@@ -1,7 +1,6 @@
-# A Search for the variation of the speed of light using galaxy clusters gas mass fraction
-measurements   
-[![DOI](https://zenodo.org/badge/DOI/10.1088/1475-7516/2021/10/084.svg)](https://doi.org/10.1088/1475-7516/2021/11/034)
-[![Inspire HEP](https://img.shields.io/badge/Inspire-HEP-orange)](https://inspirehep.net/literature/1933934)
+# A search for the variation of speed of light using galaxy cluster gas mass fraction measurements
+[![DOI](https://zenodo.org/badge/DOI/10.1088/1475-7516/2021/11/034.svg)](https://doi.org/10.1088/1475-7516/2021/11/034)
+[![arXiv](https://img.shields.io/badge/arXiv-2109.14512-b31b1b)](https://arxiv.org/abs/2109.14512)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--7182--7273-green)](https://orcid.org/0000-0001-7182-7273)
 
 
@@ -14,7 +13,7 @@ universal baryonic mean) and one varying with redshift. We also consider the inf
 H0 estimates on our results.
 
 We achieve this by employing Gaussian Processes Regression (GPR) to reconstruct the luminosity distance for 3 different priors on $H_{0}$. One for a H_{0} estimate using
-a model-independent measure of H(z) called Cosmic Chronometers, for another prior on $H_{0}$ we use the Planck best-fit of CMB and finally the prior of $H_{0}$ using Ries measurements. We maximize the likelihoods for 2 distinct models: (i) a model with  varying c, $c \equiv c(z) = 1 + c_{1}z$ with a constant depletion factor, (ii) a model with a varying c $c\equiv c(z) = (1 + c{1}z)$ with a depletion factor $\gamma (z) = (1+\gamma_{1}z)$. 
+a model-independent measure of H(z) called Cosmic Chronometers, for another prior on $H_{0}$ we use the Planck best-fit of CMB and finally the prior of $H_{0}$ using Riess measurements. We maximize the likelihoods for 2 distinct models: (i) a model with  varying c, $c \equiv c(z) = 1 + c_{1}z$ with a constant depletion factor, (ii) a model with a varying c $c\equiv c(z) = (1 + c_{1}z)$ with a depletion factor $\gamma (z) = (1+\gamma_{1}z)$. 
 
 And our results are summarized in the table:
 
@@ -29,11 +28,8 @@ And our results are summarized in the table:
 | Pantheon Sample with Riess $H_0$ prior   | $0.85\pm0.08$          | -                          | $-0.198\pm0.052$      |
 | Pantheon Sample with Riess $H_0$ prior   | $0.85(1+\gamma_1z)$    | $-0.097^{+0.298}_{-0.249}$ | $-0.141\pm0.178$     |
 
-For more details on my publication, see: [arXiv](https://arxiv.org/abs/2109.14512v1).
-Export citation:
-<div style="background-color: Snow; padding: 10px; margin-top: 10px;">
-    <a href="https://htmlpreview.github.io/?https://github.com/aCosmicDebugger/Galaxy-Clusters-Cosmic-Chronometers-EEP/blob/main/bibtex.html" style="color: MidnightBlue;">bibtex.txt</a>
-</div>
+For more details on my publication, see: [arXiv](https://arxiv.org/abs/2109.14512).
+Citation: [Download BibTeX](bibtex.txt) · [Published article (JCAP, 2021)](https://doi.org/10.1088/1475-7516/2021/11/034)
 
 
 
